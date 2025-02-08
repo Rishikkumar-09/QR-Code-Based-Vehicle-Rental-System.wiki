@@ -1,3 +1,4 @@
+
 Welcome to the QR-Code-Based-Vehicle-Rental-System wiki!
 
 Here’s a structured **Wiki** for your **QR-Code-Based Vehicle Rental System** GitHub repository. This will help organize project documentation efficiently.
@@ -77,6 +78,10 @@ python qr_scanner.py
 4. A pop-up displays rental details.
 
 ---
+
+![Screenshot 2025-02-08 182738](https://github.com/user-attachments/assets/df777041-acf4-40f2-9cb2-8aea5b60915e)
+![Screenshot 2025-02-08 182810](https://github.com/user-attachments/assets/4f68da3f-63dd-4957-89f4-7dd38d7eb720)
+
 
 ## **5. Applications**
 - **Vehicle Rental Management**
